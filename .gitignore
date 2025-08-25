@@ -1,0 +1,24 @@
+.env
+/node_modules
+/.pnp
+.pnp.js
+/motoData.json
+/NothingData.json
+/oneplusData.json
+/pixelData.json
+/samsungData.json
+/appleData.json
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.env
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
